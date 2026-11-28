@@ -171,9 +171,94 @@ footer p{font:10px var(--mono);color:var(--muted)}
  .panel{padding:21px}
 }
 </style>
+
+<style id="sam-certificates-style">
+.sam-certificates-cta {
+  margin: 28px auto;
+  padding: 28px 22px;
+  max-width: 1050px;
+  width: calc(100% - 36px);
+  border: 1px solid rgba(66,200,255,.65);
+  border-radius: 20px;
+  background: linear-gradient(120deg,#102b48,#123c60,#102b48);
+  box-shadow: 0 8px 35px rgba(0,170,255,.20);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.sam-certificates-cta .sam-cta-label {
+  color: #75dcff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 9px;
+}
+.sam-certificates-cta h2 {
+  color: #fff;
+  font-size: clamp(23px,4vw,34px);
+  margin: 5px 0 8px;
+  font-weight: 800;
+}
+.sam-certificates-cta p {
+  color: #d0e8f8;
+  font-size: 15px;
+  margin: 0 auto 20px;
+}
+.sam-certificates-cta .sam-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 27px;
+  min-height: 54px;
+  border-radius: 10px;
+  background: linear-gradient(90deg,#39c6ff,#78e5ff);
+  color: #061522 !important;
+  text-decoration: none !important;
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: .7px;
+  box-shadow: 0 5px 22px rgba(57,198,255,.35);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.sam-certificates-cta .sam-cta-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 28px rgba(57,198,255,.5);
+}
+.sam-certificates-cta .sam-cta-note {
+  display: block;
+  color: #a9cce0;
+  font-size: 12px;
+  margin-top: 13px;
+}
+@media(max-width:600px) {
+  .sam-certificates-cta {
+    width: calc(100% - 24px);
+    padding: 25px 15px;
+    margin: 20px auto;
+  }
+  .sam-certificates-cta .sam-cta-button {
+    width: 100%;
+    padding: 15px 12px;
+  }
+}
+</style>
+
 </head>
 
 <body>
+
+<section id="sam-certificates-cta" class="sam-certificates-cta">
+  <div class="sam-cta-label">LEARNING • GROWTH • ACHIEVEMENT</div>
+  <h2>🏆 My Professional Certificates</h2>
+  <p>Explore my certifications in C Programming, Artificial Intelligence and Professional Skills.</p>
+  <a class="sam-cta-button" href="certificates.html">
+    🏆 VIEW MY CERTIFICATES <span aria-hidden="true">→</span>
+  </a>
+  <span class="sam-cta-note">Explore all 3 certificates and their verification links</span>
+</section>
+
+
 <nav>
  <div class="container nav-inner">
   <a href="#home" class="logo">SAM<span>CLOUD.</span></a>
