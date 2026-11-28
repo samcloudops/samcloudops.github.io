@@ -244,9 +244,164 @@ footer p{font:10px var(--mono);color:var(--muted)}
 }
 </style>
 
+
+<style id="sam-premium-portfolio-style">
+.sam-hero {
+  max-width:1150px;
+  width:calc(100% - 36px);
+  margin:45px auto;
+  padding:42px;
+  display:grid;
+  grid-template-columns:1.3fr .7fr;
+  align-items:center;
+  gap:45px;
+  background:linear-gradient(135deg,#101d31,#0b1424);
+  border:1px solid rgba(66,200,255,.23);
+  border-radius:24px;
+  box-shadow:0 15px 50px rgba(0,0,0,.25);
+}
+.sam-hero-content{min-width:0}
+.sam-hero-label{
+  color:#48ccff;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:3px;
+  margin-bottom:18px;
+}
+.sam-hero h1{
+  color:#fff;
+  font-size:clamp(34px,5vw,57px);
+  line-height:1.12;
+  margin:0 0 14px;
+  font-weight:850;
+}
+.sam-hero h1 span{color:#42c8ff}
+.sam-hero-role{
+  color:#c6d9ec;
+  font-size:clamp(16px,2vw,20px);
+  font-weight:600;
+  margin-bottom:18px;
+}
+.sam-hero-description{
+  color:#9fb1c8;
+  font-size:15px;
+  line-height:1.9;
+  max-width:590px;
+  margin-bottom:25px;
+}
+.sam-hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:13px;
+}
+.sam-hero-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:13px 21px;
+  border-radius:9px;
+  text-decoration:none!important;
+  font-size:14px;
+  font-weight:800;
+  transition:.2s ease;
+}
+.sam-hero-btn.primary{
+  color:#071522!important;
+  background:linear-gradient(100deg,#36c5ff,#80e5ff);
+  box-shadow:0 5px 22px rgba(54,197,255,.2);
+}
+.sam-hero-btn.secondary{
+  color:#62d5ff!important;
+  border:1px solid #42c8ff;
+  background:transparent;
+}
+.sam-hero-btn:hover{transform:translateY(-3px)}
+.sam-hero-photo{
+  width:100%;
+  max-width:330px;
+  justify-self:center;
+  padding:9px;
+  border:1px solid rgba(66,200,255,.6);
+  border-radius:19px;
+  background:linear-gradient(145deg,#193b59,#101a2a);
+  box-shadow:0 12px 38px rgba(0,170,255,.17);
+  overflow:hidden;
+}
+.sam-hero-photo img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:718/1129;
+  object-fit:contain;
+  object-position:center;
+  border-radius:12px;
+}
+.sam-hero-photo-caption{
+  text-align:center;
+  color:#91c9e5;
+  font-size:11px;
+  letter-spacing:2px;
+  padding:12px 4px 3px;
+  font-weight:700;
+}
+@media(max-width:760px){
+  .sam-hero{
+    grid-template-columns:1fr;
+    padding:27px 20px;
+    gap:28px;
+    margin:25px auto;
+  }
+  .sam-hero-content{text-align:center}
+  .sam-hero-description{margin-left:auto;margin-right:auto}
+  .sam-hero-actions{justify-content:center}
+  .sam-hero-photo{max-width:260px}
+}
+</style>
+
 </head>
 
 <body>
+
+<section class="sam-hero" id="sam-premium-hero">
+  <div class="sam-hero-content">
+    <div class="sam-hero-label">WELCOME TO MY PROFESSIONAL PORTFOLIO</div>
+
+    <h1>Hi, I'm <span>Samarth Kharose.</span></h1>
+
+    <div class="sam-hero-role">
+      BCA Student | Aspiring Cloud &amp; DevOps Engineer
+    </div>
+
+    <p class="sam-hero-description">
+      I am building my career in Cloud Computing and DevOps through
+      continuous learning and practical exploration. My current focus
+      includes Linux, Networking, Git, AWS fundamentals and
+      infrastructure technologies.
+    </p>
+
+    <div class="sam-hero-actions">
+      <a class="sam-hero-btn primary" href="certificates.html">
+        VIEW CERTIFICATES ↗
+      </a>
+
+      <a class="sam-hero-btn secondary"
+         href="https://github.com/samcloudops"
+         target="_blank" rel="noopener">
+        EXPLORE GITHUB ↗
+      </a>
+    </div>
+  </div>
+
+  <div class="sam-hero-photo">
+    <img
+      src="assets/images/samarth-profile.png"
+      alt="Professional portrait of Samarth Kharose"
+      width="718"
+      height="1129"
+      fetchpriority="high">
+    <div class="sam-hero-photo-caption">SAMARTH KHAROSE</div>
+  </div>
+</section>
 
 <section id="sam-certificates-cta" class="sam-certificates-cta">
   <div class="sam-cta-label">LEARNING • GROWTH • ACHIEVEMENT</div>
@@ -257,6 +412,9 @@ footer p{font:10px var(--mono);color:var(--muted)}
   </a>
   <span class="sam-cta-note">Explore all 3 certificates and their verification links</span>
 </section>
+
+
+
 
 
 <nav>
