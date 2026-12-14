@@ -3,130 +3,284 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Professional certificates and learning achievements of Samarth Kharose.">
+<meta name="description" content="Certificates and professional learning achievements of Samarth Kharose.">
+<meta name="theme-color" content="#080d18">
 <title>Certificates | SAMCLOUD</title>
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{
-  background:#080d18;color:#e8eefc;
-  font-family:Arial,Helvetica,sans-serif;
-  line-height:1.6;min-height:100vh
+:root {
+  --bg: #080d18;
+  --panel: #101a2b;
+  --border: #263852;
+  --cyan: #42c8ff;
+  --text: #edf5ff;
+  --muted: #9aabc3;
 }
-header{
-  display:flex;justify-content:space-between;align-items:center;
-  padding:22px 7%;border-bottom:1px solid #26344b;
-  background:#0b1220
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, Arial, sans-serif;
+  line-height: 1.6;
 }
-.logo{font-size:23px;font-weight:800;letter-spacing:2px;color:#42c8ff}
-header a,.back{color:#42c8ff;text-decoration:none}
-.hero{text-align:center;padding:75px 20px 45px}
-.hero .tag{color:#42c8ff;font-size:12px;letter-spacing:3px;font-weight:bold}
-.hero h1{font-size:clamp(32px,6vw,52px);margin:12px 0}
-.hero h1 span{color:#42c8ff}
-.hero p{color:#9aabc3;max-width:650px;margin:auto}
-.container{max-width:1100px;margin:auto;padding:25px 22px 80px}
-.stats{
-  display:flex;justify-content:center;gap:35px;flex-wrap:wrap;
-  margin:10px 0 35px;color:#a9bad1;font-size:14px
+
+header {
+  min-height: 76px;
+  padding: 16px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid var(--border);
 }
-.stats strong{color:#42c8ff;font-size:21px;display:block;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:23px}
-.card{
-  background:linear-gradient(145deg,#121f33,#0e1727);
-  border:1px solid #263852;border-radius:16px;padding:27px;
-  display:flex;flex-direction:column;transition:.25s
+
+.logo {
+  color: var(--cyan);
+  font-weight: 900;
+  letter-spacing: 3px;
+  font-size: 23px;
 }
-.card:hover{transform:translateY(-5px);border-color:#42c8ff}
-.number{color:#42c8ff;font-size:12px;letter-spacing:2px;margin-bottom:17px}
-.card h2{font-size:21px;line-height:1.4;margin-bottom:15px}
-.card p{color:#a7b5ca;font-size:14px;margin:5px 0}
-.card .date{color:#42c8ff;margin-top:13px}
-.card .id{font-size:12px;color:#8295af;overflow-wrap:anywhere}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:23px}
-.btn{
-  display:inline-block;padding:10px 15px;border-radius:7px;
-  background:#42c8ff;color:#07111e;text-decoration:none;
-  font-size:13px;font-weight:bold
+
+header a, .back {
+  color: var(--cyan);
+  text-decoration: none;
 }
-.btn.secondary{background:transparent;border:1px solid #42c8ff;color:#42c8ff}
-footer{
-  text-align:center;padding:26px 15px;border-top:1px solid #26344b;
-  color:#8393aa;font-size:13px
+
+.hero {
+  text-align: center;
+  padding: 75px 20px 48px;
 }
-@media(max-width:500px){
-  header{padding:18px 5%}
-  .hero{padding-top:55px}
-  .card{padding:23px}
+
+.eyebrow {
+  color: var(--cyan);
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: clamp(34px, 7vw, 58px);
+  line-height: 1.15;
+  margin: 16px 0;
+}
+
+h1 span { color: var(--cyan); }
+
+.hero p {
+  color: var(--muted);
+  max-width: 650px;
+  margin: auto;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.stat {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  border-radius: 12px;
+  padding: 12px 22px;
+}
+
+.stat strong {
+  color: var(--cyan);
+  font-size: 23px;
+  display: block;
+}
+
+.stat small { color: var(--muted); }
+
+.container {
+  max-width: 1120px;
+  margin: auto;
+  padding: 15px 22px 85px;
+}
+
+.section-title {
+  font-size: 22px;
+  margin-bottom: 24px;
+}
+
+.section-title span { color: var(--cyan); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+  gap: 23px;
+}
+
+.card {
+  background: linear-gradient(145deg, #142239, #0d1625);
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  transition: .25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--cyan);
+}
+
+.tag {
+  color: var(--cyan);
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 800;
+  margin-bottom: 17px;
+}
+
+.card h2 {
+  font-size: 21px;
+  line-height: 1.4;
+  margin-bottom: 13px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.card .date {
+  color: var(--cyan);
+  margin-top: 7px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: auto;
+  padding-top: 23px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 15px;
+  background: var(--cyan);
+  color: #07111d;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.btn.secondary {
+  background: transparent;
+  border: 1px solid var(--cyan);
+  color: var(--cyan);
+}
+
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+footer span { color: var(--cyan); }
+
+@media(max-width: 500px) {
+  header { padding: 15px 5%; }
+  .hero { padding-top: 55px; }
+  .container { padding-left: 16px; padding-right: 16px; }
 }
 </style>
 </head>
+
 <body>
 
 <header>
   <div class="logo">SAMCLOUD.</div>
-  <a href="index.html" class="back">← Back to Portfolio</a>
+  <a href="index.html">← Back to Portfolio</a>
 </header>
 
 <section class="hero">
-  <div class="tag">LEARNING • GROWTH • ACHIEVEMENT</div>
-  <h1>Certificates & <span>Achievements</span></h1>
-  <p>A record of my continuous learning journey, technical development
-  and commitment to professional growth.</p>
+  <div class="eyebrow">LEARNING • DEVELOPMENT • ACHIEVEMENTS</div>
+  <h1>Certificates & <span>Credentials</span></h1>
+  <p>
+    My continuous learning journey through programming,
+    artificial intelligence and professional development.
+  </p>
+
+  <div class="stats">
+    <div class="stat"><strong>04</strong><small>Certificates</small></div>
+    <div class="stat"><strong>02</strong><small>Learning Providers</small></div>
+    <div class="stat"><strong>03</strong><small>Learning Domains</small></div>
+  </div>
 </section>
 
 <main class="container">
-  <div class="stats">
-    <div><strong>03</strong>Certificates</div>
-    <div><strong>02</strong>Learning platforms</div>
-    <div><strong>2026</strong>Learning journey</div>
-  </div>
+  <h2 class="section-title">My <span>Achievements</span></h2>
 
-  <section class="grid">
+  <div class="grid">
 
     <article class="card">
-      <div class="number">01 / PROGRAMMING</div>
+      <div class="tag">01 / PROGRAMMING</div>
       <h2>Introduction to C</h2>
-      <p><strong>Issuing organisation:</strong> SoloLearn</p>
-      <p>Successfully completed the course by demonstrating theoretical
-      and practical understanding of C programming.</p>
+      <p>Provider: SoloLearn</p>
+      <p>Foundational theoretical and practical understanding of C programming.</p>
       <p class="date">Issued: 28 November 2026</p>
-      <p class="id">Certificate ID: CC-O1ZBQAMZ</p>
+      <p>Certificate ID: CC-O1ZBQAMZ</p>
       <div class="actions">
-        <a class="btn" href="assets/certificates/introduction-to-c.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+        <a class="btn" href="assets/certificates/introduction-to-c.pdf" target="_blank" rel="noopener">View Certificate</a>
       </div>
     </article>
 
     <article class="card">
-      <div class="number">02 / PROFESSIONAL DEVELOPMENT</div>
-      <h2>Lifelong Professional Skills</h2>
-      <p><strong>Issuing organisation:</strong> IBM SkillsBuild</p>
-      <p>Professional learning achievement focused on lifelong professional skills.</p>
-      <p class="date">Issued: 11 September 2026</p>
+      <div class="tag">02 / WEB DEVELOPMENT</div>
+      <h2>Introduction to HTML</h2>
+      <p>Provider: SoloLearn</p>
+      <p>Course completion demonstrating theoretical and practical understanding of HTML.</p>
+      <p class="date">Issued: 14 December 2026</p>
+      <p>Certificate ID: CC-KKMVQ4PQ</p>
       <div class="actions">
-        <a class="btn" href="assets/certificates/lifelong-professional-skills.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
-        <a class="btn secondary" href="https://www.credly.com/go/HYRNzN6W" target="_blank" rel="noopener">Verify ↗</a>
+        <a class="btn" href="assets/certificates/introduction-to-html.jpg" target="_blank" rel="noopener">View Certificate</a>
       </div>
     </article>
 
     <article class="card">
-      <div class="number">03 / ARTIFICIAL INTELLIGENCE</div>
+      <div class="tag">03 / ARTIFICIAL INTELLIGENCE</div>
       <h2>AI Fundamentals: Foundations for Understanding AI</h2>
-      <p><strong>Issuing organisation:</strong> IBM SkillsBuild</p>
-      <p>Foundational learning achievement in understanding Artificial Intelligence.</p>
+      <p>Provider: IBM SkillsBuild</p>
+      <p>Foundational learning in artificial intelligence.</p>
       <p class="date">Issued: 10 September 2026</p>
       <div class="actions">
-        <a class="btn" href="assets/certificates/ai-fundamentals.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
-        <a class="btn secondary" href="https://www.credly.com/go/Rte1k1nU" target="_blank" rel="noopener">Verify ↗</a>
+        <a class="btn" href="assets/certificates/ai-fundamentals.pdf" target="_blank" rel="noopener">View Certificate</a>
+        <a class="btn secondary" href="https://www.credly.com/go/Rte1k1nU" target="_blank" rel="noopener">Verify</a>
       </div>
     </article>
 
-  </section>
+    <article class="card">
+      <div class="tag">04 / PROFESSIONAL DEVELOPMENT</div>
+      <h2>Lifelong Professional Skills</h2>
+      <p>Provider: IBM SkillsBuild</p>
+      <p>Professional development and continuous learning.</p>
+      <p class="date">Issued: 11 September 2026</p>
+      <div class="actions">
+        <a class="btn" href="assets/certificates/lifelong-professional-skills.pdf" target="_blank" rel="noopener">View Certificate</a>
+        <a class="btn secondary" href="https://www.credly.com/go/HYRNzN6W" target="_blank" rel="noopener">Verify</a>
+      </div>
+    </article>
+
+  </div>
 </main>
 
 <footer>
-  © 2026 SAMCLOUD | Samarth Kharose
-  <br>Continuous Learning. Technical Growth. Professional Excellence.
+  © 2026 <span>SAMCLOUD</span> | Samarth Kharose
+  <br>
+  Continuous Learning. Technical Growth. Professional Excellence.
 </footer>
 
 </body>
